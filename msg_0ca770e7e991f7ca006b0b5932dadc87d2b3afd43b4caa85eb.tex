@@ -1,0 +1,185 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\bullet$}
+\renewcommand\labelitemii{$\bullet$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%--------------- Header (centered) ---------------
+\begin{center}
+  {\Large \textbf{Arumalla Mohit Krishna}} \\
+  New York, USA \\
+  +1-631-352-8643 \enspace | \enspace mohitkrishna.arumalla@stonybrook.edu \enspace | \enspace \href{https://www.linkedin.com/in/mohit-krishna-arumalla}{linkedin.com/in/mohit-krishna-arumalla}
+\end{center}
+
+%--PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Full Stack Developer} with 2+ years of experience developing scalable web applications using \textbf{Java 8/17}, \textbf{Spring Boot}, \textbf{SQL/NoSQL}, \textbf{Kafka}, and modern frontend frameworks like \textbf{React.js} and \textbf{TypeScript}. Proficient in writing clean, maintainable, and efficient code following Agile Scrum methodologies, with expertise in end-to-end software development lifecycle including API design, testing, deployment, and performance optimization. Experience with integration of AI components and RAG pipelines using \textbf{Spring AI} and vector databases. Currently pursuing MS in Computer Science at \textbf{Stony Brook University}.
+    }}
+  \end{itemize}
+\vspace{-16pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}: Java (8/17), JavaScript, TypeScript, SQL, Python \\
+     \textbf{Frameworks \& Tools}: Spring Boot, Maven, React.js (Angular 2+ basic familiarity), HTML5, CSS, Node.js, RabbitMQ, Kafka, CI/CD \\
+     \textbf{Databases}: MySQL, PostgreSQL, NoSQL (Elasticsearch, Redis, Vector Databases) \\
+     \textbf{Cloud \& Infrastructure}: Docker, Kubernetes, AWS, Monitoring \\
+     \textbf{AI/ML}: Basic understanding of LLMs and RAG, Spring AI, LangChain4j, Vector embeddings, Retrieval optimization \\
+    }}
+ \end{itemize}
+\vspace{-16pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Master of Science in Computer Science}{Aug 2025 -- Dec 2026}
+      {Stony Brook University, New York, USA}{}
+    \resumeSubheading
+      {Bachelor of Engineering in Electronics and Communication}{Aug 2019 -- 2023}
+      {Birla Institute of Technology and Science, Pilani, India}{GPA: 8.02/10}
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\textbf{Software Engineer II}}{\textbf{Apr 2024 -- Aug 2025}}
+      {\textbf{Infra.Market}}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Developed scalable distributed backend services using \textbf{Java 17}, \textbf{Spring Boot}, \textbf{Kafka}, \textbf{RabbitMQ}, \textbf{PostgreSQL}, and \textbf{NoSQL} stores, ensuring clean, efficient, and reusable code.}
+        \resumeItem{Implemented fault-tolerant real-time CDC pipelines using Apache Flink and Kafka, reducing data synchronization latency to $\sim$500ms with exactly-once semantics.}
+        \resumeItem{Integrated RESTful APIs and backend services with frontend \textbf{React.js} applications using \textbf{TypeScript}, enhancing product search and discovery features.}
+        \resumeItem{Participated actively in Agile Scrum ceremonies, owning the full software development lifecycle including requirement analysis, design, testing, and deployment.}
+        \resumeItem{Collaborated on CI/CD pipelines, performance optimization, monitoring setups, and security best practices for production-grade APIs.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\textbf{Software Engineer I}}{\textbf{Jul 2023 -- Mar 2024}}
+      {\textbf{Infra.Market}}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Owned backend \textbf{Spring Boot} microservices supporting product search and location features, handling 500K+ daily requests with efficient \textbf{SQL} and \textbf{NoSQL} data handling.}
+        \resumeItem{Resolved critical connection leaks in PostgreSQL using \textbf{Gorm ORM}, reducing database pool exhaustion by 85\%.}
+        \resumeItem{Enhanced frontend UI performance using \textbf{React.js}, lazy loading, memoization, and debouncing, improving user experience by 45\%.}
+        \resumeItem{Built and maintained data pipelines with Apache Airflow for syncing data from BigQuery to Elasticsearch with optimized query execution and alerting.}
+        \resumeItem{Conducted thorough code reviews to ensure adherence to software design principles and maintainability.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{CodeLens} -- \emph{Python, Elasticsearch, PyTorch}}{\textbf{Sept 2026}}
+          \resumeItemListStart
+            \resumeItem{Built a repository-aware \textbf{RAG} service mapping errors and stack traces to source locations using \textbf{Tree-sitter}, hybrid BM25/vector retrieval, and LLM explanations with commit-specific file and line citations.}
+            \resumeItem{Fine-tuned a cross-encoder reranker on query-code pairs and hard negatives, leveraging \textbf{Weights \& Biases} for hyperparameter tuning and monitoring.}
+            \resumeItem{Implemented incremental Git indexing, FastAPI backend serving, and Redis caching; evaluated Recall@10, MRR@10, citation accuracy, and latency metrics.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Scalable Distributed Banking System} -- \emph{Go, gRPC, Redis, Permissioned Blockchain}}{\textbf{Aug 2025}}
+          \resumeItemListStart
+            \resumeItem{Developed a fault-tolerant banking platform using Go and gRPC with consensus protocols providing high throughput and data consistency.}
+            \resumeItem{Designed a replicated sharded datastore supporting cross-shard atomic transactions via Two-Phase Commit, handling up to 8,000 TPS.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Attention-Based Hallucination Detection in NMT} -- \emph{Python, PyTorch, mBART}}{\textbf{Dec 2025}}
+          \resumeItemListStart
+            \resumeItem{Built English--German hallucination detection pipeline analyzing attention features from mBART transformer models, leveraging metrics like entropy and grounding ratios.}
+            \resumeItem{Trained multiple classifiers on 50K WMT examples, achieving strong F1 (0.712) and ROC-AUC (0.695) performance.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+    \resumeSubHeadingListEnd
+
+\end{document}
