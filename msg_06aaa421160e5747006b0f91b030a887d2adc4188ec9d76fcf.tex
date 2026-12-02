@@ -1,0 +1,182 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\bullet$}
+\renewcommand\labelitemii{$\bullet$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%--------------- Header (centered) ---------------
+\begin{center}
+  {\Large \textbf{Arumalla Mohit Krishna}} \\
+  Seattle, WA, USA \\
+  +1-631-352-8643 \enspace | \enspace mohitkrishna.arumalla@stonybrook.edu \enspace | \enspace \href{https://www.linkedin.com/in/mohit-krishna-arumalla}{linkedin.com/in/mohit-krishna-arumalla}
+\end{center}
+
+%--PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Graduate Computer Science Student} with strong foundation in \textbf{machine learning}, \textbf{data-driven analysis}, and \textbf{software engineering}. Experienced in building and deploying robust \textbf{Python} applications for machine learning workflows including prototyping, model evaluation, and deployment. Skilled in leveraging \textbf{transformers}, \textbf{LLMs}, and \textbf{retrieval-augmented generation (RAG)} to develop intelligent systems. Passionate about translating complex business problems into scalable, data-driven technical solutions. Currently pursuing MS in Computer Science at \textbf{Stony Brook University}, graduating in December 2026.
+    }}
+  \end{itemize}
+\vspace{-16pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}: Python, Go, Java, C/C++, SQL, Scala (familiar) \\
+     \textbf{Machine Learning}: PyTorch, Transformers, Scikit-learn, RAG, LLM fine-tuning, Cross-Encoder Ranking \\
+     \textbf{Data Processing}: Apache Flink, Spark (familiar), Kafka, Airflow, BigQuery \\
+     \textbf{Databases}: PostgreSQL, Elasticsearch, Redis \\
+     \textbf{Cloud and DevOps}: AWS (EC2, S3, Lambda), Docker, Kubernetes, CI/CD pipelines \\
+     \textbf{Other}: FastAPI, RESTful APIs, gRPC, Microservices Architecture, New Relic monitoring
+    }}
+ \end{itemize}
+\vspace{-16pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Master of Science in Computer Science}{Aug 2025 -- Dec 2026}
+      {Stony Brook University, New York, USA}{}
+    \resumeSubheading
+      {Bachelor of Engineering in Electronics and Communication}{Aug 2019 -- 2023}
+      {Birla Institute of Technology and Science, Pilani, India}{GPA: 8.02/10}
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\textbf{Software Engineer II}}{\textbf{Apr 2024 -- Aug 2025}}
+      {\textbf{Infra.Market}}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented real-time data pipelines with \textbf{Apache Flink}, \textbf{Kafka}, and \textbf{Elasticsearch}, improving data freshness and integrity with exactly-once semantics.}
+        \resumeItem{Built \textbf{semantic product search} features using vector embeddings and \textbf{transformer-based models} integrated with Elasticsearch for enhanced recommendation and personalization.}
+        \resumeItem{Developed \textbf{machine learning model evaluation} workflows to monitor model quality and performance in production environments.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\textbf{Software Engineer I}}{\textbf{Jul 2023 -- Mar 2024}}
+      {\textbf{Infra.Market}}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Owned critical microservices powering search and location features, handling over 500K daily requests, demonstrating strong \textbf{reliable software development} skills in \textbf{Python} and \textbf{Go}.}
+        \resumeItem{Improved \textbf{query optimization} and implemented \textbf{data pipelines} migrating data from BigQuery to Elasticsearch to support \textbf{search relevancy} and freshness, with automated alerting for stale indices.}
+        \resumeItem{Enhanced data-driven decision-making by integrating user feedback and experimentation data to \textbf{continuously improve model and product quality}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{CodeLens} -- \emph{Python, Elasticsearch, PyTorch}}{Sept 2026}
+          \resumeItemListStart
+            \resumeItem{Built a repository-aware \textbf{RAG system} mapping errors and stack traces to source code using \textbf{Tree-sitter}, hybrid BM25/vector retrieval, and \textbf{LLM explanations} with commit-specific citations.}
+            \resumeItem{Fine-tuned a \textbf{cross-encoder reranker} on query-code pairs with hard negatives and used Weights \& Biases for hyperparameter tuning and monitoring.}
+            \resumeItem{Implemented efficient indexing, \textbf{FastAPI} serving, and caching with Redis; measured Recall@10, MRR@10, citation accuracy, and latency.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Scalable Distributed Banking System} -- \emph{Go, gRPC, Redis, Permissioned Blockchain}}{Aug 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a fault-tolerant banking platform in Go using Linear PBFT consensus and cryptographic guarantees to maintain integrity under Byzantine failure assumptions.}
+            \resumeItem{Designed a sharded replicated architecture with cross-shard atomic transactions via Two-Phase Commit, supporting up to 8,000 transactions per second.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Attention-Based Hallucination Detection in NMT} -- \emph{Python, PyTorch, mBART}}{Dec 2025}
+          \resumeItemListStart
+            \resumeItem{Implemented a hallucination detection pipeline for English--German translation using mBART attention features (entropy, attention mass, grounding ratios).}
+            \resumeItem{Trained token-, sentence-, and head-level classifiers on 50K examples, achieving \textbf{0.712 F1} and \textbf{0.695 ROC-AUC}, demonstrating strong data-driven analytical skills.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+    \resumeSubHeadingListEnd
+
+\end{document}
