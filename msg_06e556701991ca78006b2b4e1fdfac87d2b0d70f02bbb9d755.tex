@@ -1,0 +1,187 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\bullet$}
+\renewcommand\labelitemii{$\bullet$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%--------------- Header (centered) ---------------
+\begin{center}
+  {\Large \textbf{Arumalla Mohit Krishna}} \\
+  New York, USA \\
+  +1-631-352-8643 \enspace | \enspace mohitkrishna.arumalla@stonybrook.edu \enspace | \enspace \href{https://www.linkedin.com/in/mohit-krishna-arumalla}{linkedin.com/in/mohit-krishna-arumalla}
+\end{center}
+
+%--PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Software Engineer} with 2+ years of experience designing, developing, and maintaining medium to large scale enterprise applications. Skilled in writing \textbf{clean, maintainable code} and following \textbf{best practices} across multiple languages including \textbf{Python}, \textbf{Go}, and \textbf{Java}. Experienced in \textbf{Cloud (AWS)}, \textbf{CI/CD pipelines}, \textbf{API microservices development}, and using \textbf{SQL \& NoSQL} databases. Strong collaborator working with cross-functional teams, understanding business requirements, and reducing technical debt to improve \textbf{application security, performance, and reliability}.
+    }}
+  \end{itemize}
+\vspace{-16pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}: Python, Go, Java, TypeScript, C/C++ \\
+     \textbf{Backend and Systems}: Microservices, RESTful APIs, FastAPI, Node.js, gRPC, API Gateway, APIGEE \\
+     \textbf{Cloud and DevOps}: AWS (EC2, S3, Lambda, CloudFormation), CI/CD, Docker, Kubernetes, Splunk, Datadog \\
+     \textbf{Databases}: PostgreSQL, MySQL, Redis, Elasticsearch, NoSQL (DynamoDB, Cassandra) \\
+     \textbf{Monitoring \& Tools}: New Relic, Datadog, Splunk, Caching Tools, Network Security \\
+     \textbf{Testing}: Unit Testing, System Testing, Regression Testing, Test Automation \\
+     \textbf{Others}: Agentcore, MCP tools, A2A integrations, RAG, Langgraph, Performance tuning
+    }}
+ \end{itemize}
+\vspace{-16pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Master of Science in Computer Science}{Aug 2025 -- Dec 2026}
+      {Stony Brook University, New York, USA}{}
+    \resumeSubheading
+      {Bachelor of Engineering in Electronics and Communication}{Aug 2019 -- 2023}
+      {Birla Institute of Technology and Science, Pilani, India}{GPA: 8.02/10}
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\textbf{Software Engineer II}}{\textbf{Apr 2024 -- Aug 2025}}
+      {\textbf{Infra.Market}}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{\textbf{Designed, developed, and maintained} medium complexity backend systems supporting real-time data synchronization and product search using \textbf{Python}, Apache Flink, Kafka, RocksDB, and Elasticsearch.}
+        \resumeItem{\textbf{Reduced latency} of data sync from 10--15 minutes to \textasciitilde 500 ms and ensured \textbf{exactly-once processing} to improve system reliability.}
+        \resumeItem{Developed \textbf{microservices} with \textbf{API Gateway} integrations and collaborated on \textbf{CI/CD pipeline enhancements} to accelerate deployment and improve system stability.}
+        \resumeItem{Collaborated with product, design, and web teams to \textbf{align system functionality with business requirements} and marketing-focused content.}
+        \resumeItem{Participated in system testing, defect resolution, and \textbf{regression test automation} ensuring high system quality across releases.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\textbf{Software Engineer I}}{\textbf{Jul 2023 -- Mar 2024}}
+      {\textbf{Infra.Market}}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Owned key services including Search and Location microservices, building and maintaining \textbf{gRPC APIs} handling over 500k daily requests.}
+        \resumeItem{Identified and resolved \textbf{connection pool exhaustion} issues in PostgreSQL by optimizing ORM usage, improving service reliability by 85\%.}
+        \resumeItem{Developed and managed \textbf{CI/CD pipelines}, assisted in release management and supported production issues including \textbf{on-call rotations} for stability and uptime.}
+        \resumeItem{Built monitoring and alerting solutions with Slack integration to detect stale data and system anomalies.}
+        \resumeItem{Improved frontend performance by optimizing data fetch strategies, contributing to faster \textbf{time-to-interactive} and better user experience.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-12pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{CodeLens} -- \emph{Python, Elasticsearch, PyTorch}}{Sept 2026}
+          \resumeItemListStart
+            \resumeItem{Built a repository-aware RAG service mapping errors and stack traces to source locations using Tree-sitter, hybrid BM25/vector retrieval, and LLM explanations with commit-specific file and line citations.}
+            \resumeItem{Fine-tuned a cross-encoder reranker on query-code pairs and hard negatives, using Weights \& Biases Sweeps for hyperparameter tuning and logging of loss, ranking metrics, and checkpoints.}
+            \resumeItem{Implemented incremental Git indexing, FastAPI serving, and Redis caching; evaluated Recall@10, MRR@10, citation correctness, and p95 latency.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Scalable Distributed Banking System} -- \emph{Go, gRPC, Redis, Permissioned Blockchain}}{Aug 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a fault-tolerant banking platform in Go using Linear PBFT consensus, RSA signatures, and SHA-256 hashing to preserve transaction integrity under Byzantine failures.}
+            \resumeItem{Designed a replicated sharded architecture (12 servers, 30,000-key datastore) with cross-shard atomic transactions via Two-Phase Commit (2PC), handling up to 8,000 TPS.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Attention-Based Hallucination Detection in NMT} -- \emph{Python, PyTorch, mBART}}{Dec 2025}
+          \resumeItemListStart
+            \resumeItem{Built an English--German hallucination detection pipeline using mBART attention features (WMT22/WMT23): entropy, attention mass, grounding ratios.}
+            \resumeItem{Trained token-, sentence-, and head-level classifiers on 50K WMT examples, achieving 0.712 F1 and 0.695 ROC-AUC.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+    \resumeSubHeadingListEnd
+
+\end{document}
